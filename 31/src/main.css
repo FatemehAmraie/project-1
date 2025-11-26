@@ -1,0 +1,92 @@
+ @font-face {
+    font-family: yekan;
+    src: url('fonts/Yekan.ttf');
+ }
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: yekan;
+}
+body{
+    background-color: #eee;
+    direction:rtl ;
+     background: url('images/bg.jpg');
+     background-size: 100%;
+}
+#holder-section{
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.5) ;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+#main-section{
+    width: 400px;
+    min-height: 300px;
+    margin: 10px auto;
+    box-shadow: 1px 1px 3px 3px #aaa;
+    border-radius: 3px;
+    background-color: #fff;
+    padding: 25px;
+}
+table{
+    width: 100%;
+}
+table .title{
+    width: 20%;
+}
+table .content{
+    width:80% ;
+}
+table input[type='text'],
+input[type='number']{
+    margin:10px auto ;
+}
+input[type='text'],
+input[type='number']{
+width: 100%;
+border-radius:3px ;
+padding: 3px;
+border: 1px solid #aaa;
+box-shadow: 1px 1px 1px 1px #eee;
+}
+.btn{
+    background-color: #3676DF;
+    padding: 5px 25px;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    float: left;
+    border-bottom: 6px solid #305a9c;
+    cursor:pointer ;
+}
+.btn:hover{
+    border-bottom: none;
+    margin-top: 6px;
+    
+}
+#result-table thead{
+background: #3676DF;
+color: #fff;
+}
+#result-table tr td{
+    text-align: center;
+    padding: 3px;
+}
+#result-table tr:nth-child(2n){
+background-color: #eee;
+}
+tfoot{
+    background-color: #3676DF;
+    color: #fff;
+} 
+tfoot #sum{
+    text-align: left;
+    margin-left: 15px ;
+}
+@media only screen and (max-width:420px) {
+    #main-section{
+        width: 80%;
+    }
+}
